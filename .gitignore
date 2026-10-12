@@ -1,0 +1,60 @@
+# ── Secrets & environment ──
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+config/secrets.json
+
+# ── Runtime databases / dumps / caches (created on run, never commit) ──
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.dump
+*.sql.gz
+*.log
+*.tmp
+*.cache
+mitm_mcp_traffic.db
+.mitmproxy/
+outputs/
+results/
+artifacts/
+evidence/
+poc-captures/
+context/*_brief.md
+!context/.gitkeep
+
+# ── Node / Python / heavy deps (reinstall via steps in README, don't commit) ──
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.pnp/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pip-cache/
+.tox/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── OS / editor ──
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OpenCode local state ──
+.opencode/cache/
+.opencode/logs/
